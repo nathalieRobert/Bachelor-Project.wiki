@@ -1,5 +1,5 @@
 #  Introduction
-Budgeting your money is crucial no matter if you are a business owner or a particular. There are tons of tasks that need to be taken care of when money is involved. This app will help particular and small businesses to improve their finance through multiple features in one app. Currently, there are several apps that permit to budget your money, but not like this app. For example, you will have a loan section with dynamic information, for the business owner you will have different sections such as "Accounting" that give you a picture of your company’s financial health and help in daily management.
+Budgeting your money is crucial no matter if you are a business owner or a particular. There are tons of tasks that need to be taken care of when money is involved. This app will help particular and small businesses to improve their finance through multiple features in one app. Currently, there are several apps that permit to budget your money, but not like this app. 
 
 ##  Goals and Objectives
 
