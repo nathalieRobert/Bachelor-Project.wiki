@@ -7,7 +7,7 @@ Today there are several applications to budget your money on the market even mad
 
 ![Société Général App](https://github.com/nathalieRobert/Bachelor-Project/blob/master/Assets/soci%C3%A9t%C3%A9G%C3%A9n%C3%A9raleBudget.png)
 
-This application will complete the simple budget application that société générale offers today.
+This application will complete the simple budget application that société générale offers today by offering different features to run your finances (particular and pro), obtain direct information such as your borrowing capacity (an algorithm will analyze your account and give you the best deal), advise you about your fiscality (based on your account, we will provide automatics propositions to improve your tax exemption), have an overview of your investment appraisal.
 
 # 
 # Target Audience and Clientele
