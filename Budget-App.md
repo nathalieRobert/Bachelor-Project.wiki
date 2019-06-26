@@ -1,6 +1,8 @@
 #  Introduction
-##  Goals and Objectives
 Budgeting your money is crucial no matter what your business is. There are tons of tasks that need to be taken care of when money is involved. This app will help particular and small businesses to improve their finance through multiple features in one app. Currently, there are several apps that permit to budget your money, but not like this app. For example, as a particular, you will have a loan section with dynamic information.
+
+##  Goals and Objectives
+
 
 Objectif Client particulier : connaitre son pouvoir d’emprunt immédiatement, gerer son argent et son budget de maniere efficace , avoir des informations sur sa capacité financière et son score epargnant.
 
