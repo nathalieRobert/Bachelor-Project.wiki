@@ -3,9 +3,21 @@ Budgeting your money is crucial no matter if you are a business owner or a parti
 
 ##  Goals and Objectives
 
+Particular: 
+* To Have a quick preview of my borrowing power.
+* Tax optimization
+* Budget management
+* Investment
 
-Objectif Client particulier : connaitre son pouvoir d’emprunt immédiatement, gerer son argent et son budget de maniere efficace , avoir des informations sur sa capacité financière et son score epargnant.
+Entrepreneur:
+* Have all in one app
+* Simplify his daily management
+* Have a friendly user app to manage his finance
+* Stay organized, be more efficient and productive 
 
-Objectif TPE/PME : avoir des outils performants de gestion et de budget pro en 1 application afin de pouvoir gérer les finances de son entreprise + permettre d’avoir une vue globale en temps reel les factures, credits, amortissements, leasing en cours…
-
-Objectifs Banque/Conseiller client: pouvoir fidéliser la clientele pro avec un outil efficace de gestion, permettre de faire une “prospection” via l’application grace a la feature de credit dynamique et la capacité d’emprunt et de defisclisation... pour paticulier et pro.
+Banker: 
+* Fewer sales prospecting
+* Improve her sales productivity 
+* Focus on her customers' needs 
+* Reduce her client's tax income 
+* Growing and retaining customers
