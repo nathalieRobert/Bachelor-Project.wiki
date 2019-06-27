@@ -1,8 +1,6 @@
 
-#  Analysis 
+#  Benchmark 
 
-
-Today there are several applications to budget your money on the market even made by Société générale, but they are not focused on professional with accounting analytics and none with dynamic loans/fiscality information. 
 
 ![](https://github.com/nathalieRobert/Bachelor-Project/blob/master/Assets/img/Benchmark.png)
 
