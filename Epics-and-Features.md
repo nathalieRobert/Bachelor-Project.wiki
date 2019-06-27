@@ -1,5 +1,5 @@
 ### Generics Features (particulars and Pro)
-*Account overview
+* Account overview
 * Budget management
 * Categorization of spendings
 * Savings
