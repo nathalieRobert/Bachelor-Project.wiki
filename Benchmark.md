@@ -1,7 +1,4 @@
 
-#  Benchmark 
-
-
 ![](https://github.com/nathalieRobert/Bachelor-Project/blob/master/Assets/img/Benchmark.png)
 
 # 
