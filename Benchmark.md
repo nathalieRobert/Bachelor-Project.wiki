@@ -1,5 +1,5 @@
 
-![](https://github.com/nathalieRobert/Bachelor-Project/blob/master/Assets/img/Benchmark.png)
+[![](https://github.com/nathalieRobert/Bachelor-Project/blob/master/Assets/img/Benchmark.png)](https://github.com/nathalieRobert/Bachelor-Project/blob/master/Assets/img/Benchmark.png)
 
 # 
 # Target Audience and Clientele
