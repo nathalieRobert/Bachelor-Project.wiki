@@ -1,3 +1,12 @@
+### `EPIC` connexion  & settings
+
+> As Florence Sonilhac/ Pierre Martin, I want to log in of the system so that I can reach my personal data.
+
+> As Florence Sonilhac / Pierre Martin, I want to update my profile details so that the app remains effective. 
+
+> As Florence Sonilhac / Pierre Martin, I want to log out of the system so that I keep my account safe.
+
+
 ### `EPIC` Banking  
 
 > As a Florence Sonilhac I want to have a  view on my account summary so that I can check the balance of my bank account 
@@ -13,7 +22,7 @@
 ### `EPIC` Investment 
 
 
-> As Florence Sonilhac I want to have my investments score that I can invest better.
+> As Florence Sonilhac I want to have my investments score so that I can invest better.
 
 > As Julie Robert I want my customers to have a real-time credit/loans proposition so that I can sale more and advice better my clients.
 
@@ -33,7 +42,3 @@
 > As Pierre Martin I want to have fiscality advice so that I can improve my tax exemption.
 
 > As Pierre Martin I want a sales tax calculator so that I can determine what tax to apply.
-
-> As Florence Sonilhac, I want to update my profile details. 
-
-> As Florence Sonilhac, I want to log out of the system to keep my account safe.
