@@ -19,11 +19,5 @@ MONEER is a FREE application with high quality, user-friendly, safe and well-des
 
 [![](https://github.com/nathalieRobert/Bachelor-Project/blob/master/Assets/personaJulie.png)](https://github.com/nathalieRobert/Bachelor-Project/blob/master/Assets/personaJulie.png)
 
-# Scope Assessment and Planning
-# Design and Implementation
-.
-.
-.
-# Conclusion
 
 
