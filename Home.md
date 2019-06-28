@@ -6,6 +6,7 @@
 **Table of Contents**
 * [Pitch](https://github.com/nathalieRobert/Bachelor-Project/wiki#pitch)
 * [Benchmark](https://github.com/nathalieRobert/Bachelor-Project/wiki/Benchmark)
+* [Persona](https://github.com/nathalieRobert/Bachelor-Project/wiki/Persona)
 * [Epic and Features](https://github.com/nathalieRobert/Bachelor-Project/wiki/Epics-and-Features)
 * [User Story](https://github.com/nathalieRobert/Bachelor-Project/wiki/User-Story)
 
