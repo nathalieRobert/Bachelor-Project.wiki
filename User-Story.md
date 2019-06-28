@@ -1,6 +1,6 @@
 ### `EPIC` connexion  & settings
 
-> As Florence Sonilhac/ Pierre Martin, I want to log in of the system so that I can reach my personal data.
+> As Florence Sonilhac/ Pierre Martin, I want to log in so that I can reach my personal data.
 
 > As Florence Sonilhac / Pierre Martin, I want to update my profile details so that the app remains effective. 
 
