@@ -1,0 +1,8 @@
++ [Home](https://github.com/nathalieRobert/Bachelor-Project/wiki)
++ [Benchmark](https://github.com/nathalieRobert/Bachelor-Project/wiki/Benchmark)
++ [Persona](https://github.com/nathalieRobert/Bachelor-Project/wiki/Persona)
+  * [Target and Audience](https://github.com/nathalieRobert/Bachelor-Project/wiki/Persona#target-audience-and-clientele)
+     * [Particular client](https://github.com/nathalieRobert/Bachelor-Project/wiki/Persona#particular-client)
+     * [Business owner](https://github.com/nathalieRobert/Bachelor-Project/wiki/Persona#business-owner)
+     * [Personal banker](https://github.com/nathalieRobert/Bachelor-Project/wiki/Persona#personal-banker)
+  * [Goals and Objectives](https://github.com/nathalieRobert/Bachelor-Project/wiki/Persona#goals-and-objectives)
