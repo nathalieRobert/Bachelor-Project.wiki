@@ -1,4 +1,4 @@
-### Generics Features (particulars and Pro)
+### Major Features (particulars and Pro)
 * Account overview
 * Budget management
 * Categorization of spendings
@@ -7,7 +7,7 @@
 * Real-time credit calculator
 * Fiscality
 
-### Additionals features for pro 
+### Professional features
 * Dashboard (profits, expense, Reporting)
 * Bill tracking
 * Credit due
