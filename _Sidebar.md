@@ -1,4 +1,6 @@
-### Table of contents
+`Table of contents`
+***
+
 + [Home](https://github.com/nathalieRobert/Bachelor-Project/wiki)
 + [Benchmark](https://github.com/nathalieRobert/Bachelor-Project/wiki/Benchmark)
 + [Persona](https://github.com/nathalieRobert/Bachelor-Project/wiki/Persona)
