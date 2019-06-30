@@ -18,3 +18,4 @@
   * [Zoning](https://github.com/nathalieRobert/Bachelor-Project/wiki/Wireframe#zoning)
   * Login 
   * [Budgets](https://github.com/nathalieRobert/Bachelor-Project/wiki/Wireframe#budget)
++[Sitemap](https://github.com/nathalieRobert/Bachelor-Project/wiki/Sitemap)
