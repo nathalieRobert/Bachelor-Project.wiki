@@ -6,3 +6,9 @@
      * [Business owner](https://github.com/nathalieRobert/Bachelor-Project/wiki/Persona#business-owner)
      * [Personal banker](https://github.com/nathalieRobert/Bachelor-Project/wiki/Persona#personal-banker)
   * [Goals and Objectives](https://github.com/nathalieRobert/Bachelor-Project/wiki/Persona#goals-and-objectives)
+* [Fonctionalities](https://github.com/nathalieRobert/Bachelor-Project/wiki/User-Story)
+  * [Connexion and settings](https://github.com/nathalieRobert/Bachelor-Project/wiki/User-Story#epic-connexion---settings)
+  * [Banking](https://github.com/nathalieRobert/Bachelor-Project/wiki/User-Story#epic-banking)
+  * [Investments](https://github.com/nathalieRobert/Bachelor-Project/wiki/User-Story#epic-investment)
+  * [Accounting](https://github.com/nathalieRobert/Bachelor-Project/wiki/User-Story#epic-accounting)
+* https://github.com/nathalieRobert/Bachelor-Project/wiki/Wireframe
