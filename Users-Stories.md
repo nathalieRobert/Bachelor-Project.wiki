@@ -26,7 +26,7 @@
 
 > As Julie Robert I want my customers to have a real-time credit/loans proposition so that I can sale more and advice better my clients.
 
->  As Florence Sonilhac I want to have fiscality advice so that I can improve my tax exemption.
+>  As Florence Sonilhac/ Pierre Martin I want to have tax advice so that I can improve my tax exemption.
 
 
 ### `EPIC` Accounting 
@@ -38,7 +38,5 @@
 > As Pierre Martin I want to track my bill so that I can monitor my cash flow.
 
 > As Pierre Martin I want to have a view on my credit due so that I can see how much and how many time I have to pay yet. 
-
-> As Pierre Martin I want to have fiscality advice so that I can improve my tax exemption.
 
 > As Pierre Martin I want a sales tax calculator so that I can determine what tax to apply.
