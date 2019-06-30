@@ -1,6 +1,6 @@
 # MONEER
 
-<p align="center"> <img src="https://github.com/nathalieRobert/Bachelor-Project/blob/master/Assets/img/MONEERlogo.png"> </p>
+<p align="center"> <img src="https://github.com/nathalieRobert/Bachelor-Project/blob/master/Assets/img/moneerLogoBanner.png"> </p>
 
 ***
 **Table of Contents**
