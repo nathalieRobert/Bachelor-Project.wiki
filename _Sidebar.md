@@ -16,8 +16,8 @@
   * [Banking](https://github.com/nathalieRobert/Bachelor-Project/wiki/User-Story#epic-banking)
   * [Investments](https://github.com/nathalieRobert/Bachelor-Project/wiki/User-Story#epic-investment)
   * [Accounting](https://github.com/nathalieRobert/Bachelor-Project/wiki/User-Story#epic-accounting)
-* [Wireframes](https://github.com/nathalieRobert/Bachelor-Project/wiki/Wireframe)
+* [Wireframes](https://github.com/nathalieRobert/Bachelor-Project/wiki/Wireframes)
   * [Zoning](https://github.com/nathalieRobert/Bachelor-Project/wiki/Wireframe#zoning)
-  * Login 
+  * [Sign in](https://github.com/nathalieRobert/Bachelor-Project/wiki/Wireframes#sign-in)
   * [Budgets](https://github.com/nathalieRobert/Bachelor-Project/wiki/Wireframe#budget)
 * [Sitemap](https://github.com/nathalieRobert/Bachelor-Project/wiki/Sitemap)
