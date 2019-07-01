@@ -9,5 +9,5 @@
 
 ***
 
-### Budget
+### Budgets
 ![](https://github.com/nathalieRobert/Bachelor-Project/blob/master/Assets/wireframe/img/Budgets.png)
